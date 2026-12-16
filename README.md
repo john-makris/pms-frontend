@@ -258,6 +258,7 @@ Coverage reporting is configured, but no test execution or coverage measurements
 ## 🎓 Academic background and related repositories
 
 - **Thesis:** [Presence Management System (2022)](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) — ESTIA institutional repository
+- **English thesis:** [Author-approved English thesis edition (PDF)](thesis/Ioannis_Makris_Thesis_English.pdf) — includes redrawn diagrams that may differ structurally from the originals.
 - **Author:** [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/)
 - **Institution:** Harokopio University, School of Digital Technology, Department of Informatics and Telematics
 - **Supervisor:** Anargyros Tsadimas
